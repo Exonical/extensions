@@ -100,6 +100,7 @@ TARGETS += kata-containers
 TARGETS += lldpd
 TARGETS += mdadm
 TARGETS += mei
+TARGETS += mellanox-drivers
 TARGETS += mellanox-mstflint
 TARGETS += metal-agent
 TARGETS += multipath-tools

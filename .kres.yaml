@@ -38,6 +38,7 @@ spec:
     - lldpd
     - mdadm
     - mei
+    - mellanox-drivers
     - mellanox-mstflint
     - metal-agent
     - multipath-tools

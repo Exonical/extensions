@@ -1,0 +1,10 @@
+version: v1alpha1
+metadata:
+  name: mellanox-drivers
+  version: "{{ .VERSION }}"
+  author: Exonical
+  description: |
+    [{{ .TIER }}] This system extension provides Mellanox/NVIDIA network drivers (mlx4/mlx5) for ConnectX NICs and BlueField DPUs, together with the InfiniBand/RDMA kernel modules (ib_core, ib_uverbs, rdma_cm, ib_ipoib, mlx5_ib, mlx4_ib) required for RoCEv2/RDMA workloads.
+  compatibility:
+    talos:
+      version: ">= v1.5.0"
