@@ -68,6 +68,7 @@ TARGETS = amazon-ena
 TARGETS += amdgpu
 TARGETS += amd-ucode
 TARGETS += binfmt-misc
+TARGETS += bluefield-drivers
 TARGETS += bird2
 TARGETS += bnx2-bnx2x
 TARGETS += btrfs
