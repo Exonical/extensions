@@ -1,0 +1,9 @@
+kernel/drivers/platform/mellanox/mlxbf-tmfifo.ko
+kernel/drivers/platform/mellanox/mlxbf-bootctl.ko
+kernel/drivers/platform/mellanox/mlxbf-pmc.ko
+kernel/drivers/net/ethernet/mellanox/mlxbf_gige/mlxbf_gige.ko
+kernel/drivers/mmc/host/dw_mmc-bluefield.ko
+kernel/drivers/gpio/gpio-mlxbf2.ko
+kernel/drivers/gpio/gpio-mlxbf3.ko
+kernel/drivers/pinctrl/pinctrl-mlxbf3.ko
+kernel/drivers/i2c/busses/i2c-mlxbf.ko

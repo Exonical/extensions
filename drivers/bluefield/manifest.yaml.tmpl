@@ -1,0 +1,10 @@
+version: v1alpha1
+metadata:
+  name: bluefield-drivers
+  version: "{{ .VERSION }}"
+  author: Exonical
+  description: |
+    [{{ .TIER }}] This system extension provides the NVIDIA BlueField SoC platform drivers for tmfifo console/networking, firmware boot control, performance monitoring, OOB Gigabit Ethernet, eMMC, GPIO, pinctrl, and I2C.
+  compatibility:
+    talos:
+      version: ">= v1.13.0"
